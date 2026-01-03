@@ -1,0 +1,6 @@
+job_title,company,location,remote,salary_gbp,skills,experience_level
+Junior Data Analyst,UK Analytics Ltd,London,Yes,35000,"Python,SQL,Excel",Junior
+Machine Learning Engineer,AI Solutions,Remote,Yes,55000,"Python,ML,Scikit-learn",Mid
+Data Scientist,FinTech Corp,Manchester,No,60000,"Python,Statistics,ML",Mid
+Junior ML Engineer,Startup AI,Remote,Yes,42000,"Python,Pandas,ML",Junior
+Data Analyst,Business Insights,Birmingham,No,38000,"SQL,PowerBI,Excel",Junior
